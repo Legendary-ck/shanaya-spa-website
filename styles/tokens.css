@@ -1,0 +1,90 @@
+/* ============================================================================
+   SHAYANA BEAUTY SPA AND BARBER SHOP — ELEVATED DESIGN TOKENS
+   Creative Direction: "Warm Modern Sanctuary"
+   Tactile Alabaster Stone × Espresso Noir × Burnished Antique Brass
+   ============================================================================ */
+
+:root {
+  /* Core Surfaces — Warmer, richer architectural neutrals */
+  --bg-alabaster: #f7f3ec;
+  --bg-travertine: #ece4d6;
+  --bg-sand-soft: #f2ece0;
+  --bg-paper: #fbf8f2;
+  --bg-espresso: #161210;
+  --bg-espresso-deep: #100d0b;
+  --bg-charcoal: #1f1a17;
+  --bg-charcoal-elevated: #28211d;
+
+  /* Brand Accent — Refined Burnished Antique Brass */
+  --accent-brass: #b9935f;
+  --accent-brass-hover: #cda874;
+  --accent-brass-deep: #8a6639;
+  --accent-champagne: #e2cfa9;
+  --accent-brass-tint: rgba(185, 147, 95, 0.13);
+  --accent-brass-glow: rgba(185, 147, 95, 0.22);
+
+  /* Botanical & Utility Accents */
+  --accent-sage: #55614a;
+  --accent-open: #6bb582;
+  --accent-closed: #c98664;
+  --accent-whatsapp: #207d4f;
+  --accent-whatsapp-hover: #196841;
+
+  /* Text Hierarchy (WCAG AA/AAA calibrated) */
+  --text-dark: #181411;
+  --text-dark-muted: #584f46;
+  --text-dark-subtle: #73685e;
+  --text-light: #f6f1e8;
+  --text-light-muted: #cbc0b2;
+  --text-light-subtle: #998e82;
+
+  /* Architectural Hairlines */
+  --border-light: rgba(24, 20, 17, 0.1);
+  --border-light-strong: rgba(24, 20, 17, 0.22);
+  --border-dark: rgba(246, 241, 232, 0.11);
+  --border-dark-strong: rgba(246, 241, 232, 0.24);
+  --border-brass: rgba(185, 147, 95, 0.44);
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Calibrated Type Scale */
+  --text-xs: 0.72rem;
+  --text-sm: 0.85rem;
+  --text-base: 0.98rem;
+  --text-lg: 1.12rem;
+  --text-xl: 1.38rem;
+  --text-2xl: clamp(1.7rem, 2.5vw, 2.25rem);
+  --text-3xl: clamp(2.25rem, 4.3vw, 3.65rem);
+  --text-hero: clamp(2.85rem, 6.4vw, 5.75rem);
+
+  /* Layout & Spacing */
+  --container-max: 1320px;
+  --container-pad: clamp(1.2rem, 4.2vw, 3.5rem);
+  --section-py: clamp(4.75rem, 8.8vw, 8.75rem);
+  --header-height: 78px;
+
+  /* Architectural Radii — restrained & timeless */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-pill: 999px;
+
+  /* Tactile Darkroom Photo Grading */
+  --photo-grade-warm: sepia(0.11) contrast(1.04) saturate(0.88);
+  --photo-grade-mono: sepia(0.16) contrast(1.07) brightness(0.95);
+
+  /* Elevation */
+  --shadow-soft: 0 22px 60px -28px rgba(18, 14, 12, 0.2);
+  --shadow-card: 0 14px 40px -24px rgba(18, 14, 12, 0.16);
+  --shadow-elevated: 0 32px 84px -28px rgba(8, 6, 5, 0.5);
+  --shadow-header: 0 10px 34px -20px rgba(18, 14, 12, 0.18);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 210ms;
+  --dur-base: 380ms;
+  --dur-slow: 720ms;
+}
